@@ -1,0 +1,75 @@
+base__re10k__on__s42 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 42 --draw 0 --save-model
+base__re10k__on__s123 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 123 --draw 1 --save-model
+base__re10k__on__s456 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 456 --draw 2 --save-model
+base__re10k__oq__s42 | naca0012_re10k | sphinx_naca_re10k_A_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 42 --draw 0 --save-model
+base__re10k__oq__s123 | naca0012_re10k | sphinx_naca_re10k_A_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 123 --draw 1 --save-model
+base__re10k__oq__s456 | naca0012_re10k | sphinx_naca_re10k_A_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 456 --draw 2 --save-model
+base__re10k__nn__s42 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --save-model
+base__re10k__nn__s123 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --save-model
+base__re10k__nn__s456 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --save-model
+base__re10k__nq__s42 | naca0012_re10k | sphinx_naca_re10k_nonoverlap_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --save-model
+base__re10k__nq__s123 | naca0012_re10k | sphinx_naca_re10k_nonoverlap_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --save-model
+base__re10k__nq__s456 | naca0012_re10k | sphinx_naca_re10k_nonoverlap_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --save-model
+single__re10k__single__s42 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --width 256 --save-model
+single__re10k__single__s123 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --width 256 --save-model
+single__re10k__single__s456 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --width 256 --save-model
+offq__re10k__offq__s42 | naca0012_re10k | sphinx_naca_re10k_offset_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --save-model
+offq__re10k__offq__s123 | naca0012_re10k | sphinx_naca_re10k_offset_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --save-model
+offq__re10k__offq__s456 | naca0012_re10k | sphinx_naca_re10k_offset_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --save-model
+uv__re10k__on__s42 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 42 --draw 0 --data-vars uv --save-model
+uv__re10k__on__s123 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 123 --draw 1 --data-vars uv --save-model
+uv__re10k__on__s456 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 456 --draw 2 --data-vars uv --save-model
+uv__re10k__oq__s42 | naca0012_re10k | sphinx_naca_re10k_A_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 42 --draw 0 --data-vars uv --save-model
+uv__re10k__oq__s123 | naca0012_re10k | sphinx_naca_re10k_A_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 123 --draw 1 --data-vars uv --save-model
+uv__re10k__oq__s456 | naca0012_re10k | sphinx_naca_re10k_A_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 456 --draw 2 --data-vars uv --save-model
+uv__re10k__nn__s42 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --data-vars uv --save-model
+uv__re10k__nn__s123 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --data-vars uv --save-model
+uv__re10k__nn__s456 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --data-vars uv --save-model
+uv__re10k__nq__s42 | naca0012_re10k | sphinx_naca_re10k_nonoverlap_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --data-vars uv --save-model
+uv__re10k__nq__s123 | naca0012_re10k | sphinx_naca_re10k_nonoverlap_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --data-vars uv --save-model
+uv__re10k__nq__s456 | naca0012_re10k | sphinx_naca_re10k_nonoverlap_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --data-vars uv --save-model
+uv__re10k__single__s42 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --width 256 --data-vars uv --save-model
+uv__re10k__single__s123 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --width 256 --data-vars uv --save-model
+uv__re10k__single__s456 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --width 256 --data-vars uv --save-model
+nonut__re10k__on__s42 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 42 --draw 0 --no-nut --save-model
+nonut__re10k__on__s123 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 123 --draw 1 --no-nut --save-model
+nonut__re10k__on__s456 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 456 --draw 2 --no-nut --save-model
+nonut__re10k__oq__s42 | naca0012_re10k | sphinx_naca_re10k_A_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 42 --draw 0 --no-nut --save-model
+nonut__re10k__oq__s123 | naca0012_re10k | sphinx_naca_re10k_A_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 123 --draw 1 --no-nut --save-model
+nonut__re10k__oq__s456 | naca0012_re10k | sphinx_naca_re10k_A_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 456 --draw 2 --no-nut --save-model
+nonut__re10k__nn__s42 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --no-nut --save-model
+nonut__re10k__nn__s123 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --no-nut --save-model
+nonut__re10k__nn__s456 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --no-nut --save-model
+nonut__re10k__nq__s42 | naca0012_re10k | sphinx_naca_re10k_nonoverlap_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --no-nut --save-model
+nonut__re10k__nq__s123 | naca0012_re10k | sphinx_naca_re10k_nonoverlap_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --no-nut --save-model
+nonut__re10k__nq__s456 | naca0012_re10k | sphinx_naca_re10k_nonoverlap_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --no-nut --save-model
+nonut__re10k__single__s42 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --width 256 --no-nut --save-model
+nonut__re10k__single__s123 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --width 256 --no-nut --save-model
+nonut__re10k__single__s456 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --width 256 --no-nut --save-model
+nnstrict__re10k__nnstrict__s42 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --strict-partition --save-model
+nnstrict__re10k__nnstrict__s123 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --strict-partition --save-model
+nnstrict__re10k__nnstrict__s456 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --strict-partition --save-model
+uvstrict__re10k__nnstrict__s42 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --strict-partition --data-vars uv --save-model
+uvstrict__re10k__nnstrict__s123 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --strict-partition --data-vars uv --save-model
+uvstrict__re10k__nnstrict__s456 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --strict-partition --data-vars uv --save-model
+uvnoise2__re10k__on__s42 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__on__s123 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__on__s456 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__oq__s42 | naca0012_re10k | sphinx_naca_re10k_A_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__oq__s123 | naca0012_re10k | sphinx_naca_re10k_A_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__oq__s456 | naca0012_re10k | sphinx_naca_re10k_A_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__nn__s42 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__nn__s123 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__nn__s456 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__nq__s42 | naca0012_re10k | sphinx_naca_re10k_nonoverlap_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__nq__s123 | naca0012_re10k | sphinx_naca_re10k_nonoverlap_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__nq__s456 | naca0012_re10k | sphinx_naca_re10k_nonoverlap_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__single__s42 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --width 256 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__single__s123 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --width 256 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__single__s456 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --width 256 --data-vars uv --noise 0.02 --save-model
+offqov__re10k__offqov__s42 | naca0012_re10k | sphinx_naca_re10k_A_offset_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 42 --draw 0 --save-model
+offqov__re10k__offqov__s123 | naca0012_re10k | sphinx_naca_re10k_A_offset_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 123 --draw 1 --save-model
+offqov__re10k__offqov__s456 | naca0012_re10k | sphinx_naca_re10k_A_offset_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 456 --draw 2 --save-model
+single128__re10k__single128__s42 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --width 128 --save-model
+single128__re10k__single128__s123 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --width 128 --save-model
+single128__re10k__single128__s456 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --width 128 --save-model

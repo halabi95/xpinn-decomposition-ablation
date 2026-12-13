@@ -1,0 +1,16 @@
+{
+ "nut_max_mesh": 15.33,
+ "res_all_10k": 7.503410808578273,
+ "res_far_10k": 2.660886137222533,
+ "res_near_10k": 40.36278827066698,
+ "cont_10k": 5.424810832643525,
+ "omit_conv_10k": 1.4634474781414477,
+ "omit_visc_10k": 9.491906291948359,
+ "omit_ratio_words": "about five times",
+ "nut_max_grid": 15.319075901061296,
+ "cd_ref": 0.05204669449,
+ "cl_ref": 0.2051680537,
+ "cd_range_last20": 1.444130000000099e-06,
+ "cl_range_last20": 8.4858000000132e-06,
+ "cd_stationary_clause": "and drag by less than 10^\u22125^ "
+}

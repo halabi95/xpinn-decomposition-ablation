@@ -1,0 +1,1292 @@
+[
+ {
+  "label": "cylinder_re40 | overlap near-body | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   58,
+   98,
+   88,
+   46
+  ],
+  "frac_multi": 0.29253845611419477,
+  "frac_multi_train": 0.29253845611419477,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   483,
+   466,
+   466,
+   500
+  ],
+  "frac_3plus": 0.05544530518087218,
+  "w_min": 2.040816326530612,
+  "w_max": 10.06882922175276,
+  "w_ratio": 4.933726318658853,
+  "rho_near_over_mean": 2.5289754319410025,
+  "rho_max_over_min": 6.1233721818054505,
+  "pts_multi": 74
+ },
+ {
+  "label": "cylinder_re40 | overlap near-body | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   48,
+   116,
+   95,
+   47
+  ],
+  "frac_multi": 0.29253845611419477,
+  "frac_multi_train": 0.29253845611419477,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   483,
+   466,
+   466,
+   500
+  ],
+  "frac_3plus": 0.05544530518087218,
+  "w_min": 1.7241379310344829,
+  "w_max": 12.251386904532055,
+  "w_ratio": 7.105804404628592,
+  "rho_near_over_mean": 2.5289754319410025,
+  "rho_max_over_min": 6.1233721818054505,
+  "pts_multi": 86
+ },
+ {
+  "label": "cylinder_re40 | overlap near-body f=0 | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   38,
+   104,
+   96,
+   33
+  ],
+  "frac_multi": 0.29253845611419477,
+  "frac_multi_train": 0.29253845611419477,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   483,
+   466,
+   466,
+   500
+  ],
+  "frac_3plus": 0.05544530518087218,
+  "w_min": 1.9230769230769231,
+  "w_max": 13.407097288676235,
+  "w_ratio": 6.971690590111642,
+  "rho_near_over_mean": 2.5289754319410025,
+  "rho_max_over_min": 6.1233721818054505,
+  "pts_multi": 58
+ },
+ {
+  "label": "cylinder_re40 | overlap near-body f=0 | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   36,
+   113,
+   96,
+   38
+  ],
+  "frac_multi": 0.29253845611419477,
+  "frac_multi_train": 0.29253845611419477,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   483,
+   466,
+   466,
+   500
+  ],
+  "frac_3plus": 0.05544530518087218,
+  "w_min": 1.7699115044247786,
+  "w_max": 12.90204678362573,
+  "w_ratio": 7.289656432748538,
+  "rho_near_over_mean": 2.5289754319410025,
+  "rho_max_over_min": 6.1233721818054505,
+  "pts_multi": 71
+ },
+ {
+  "label": "cylinder_re40 | overlap quadrant | draw -1",
+  "n_sub": 4,
+  "N": 196,
+  "N_k": [
+   37,
+   93,
+   28,
+   87
+  ],
+  "frac_multi": 0.18565967220380986,
+  "frac_multi_train": 0.18565967220380986,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   466,
+   466,
+   466,
+   466
+  ],
+  "frac_3plus": 0.0019920619730227967,
+  "w_min": 2.1075268817204305,
+  "w_max": 12.297297297297296,
+  "w_ratio": 5.834942084942083,
+  "rho_near_over_mean": 2.4180423733516316,
+  "rho_max_over_min": 8.216398976562475,
+  "pts_multi": 49
+ },
+ {
+  "label": "cylinder_re40 | overlap quadrant | draw 0",
+  "n_sub": 4,
+  "N": 197,
+  "N_k": [
+   29,
+   113,
+   27,
+   94
+  ],
+  "frac_multi": 0.18565967220380986,
+  "frac_multi_train": 0.18565967220380986,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   466,
+   466,
+   466,
+   466
+  ],
+  "frac_3plus": 0.0019920619730227967,
+  "w_min": 1.7433628318584071,
+  "w_max": 17.92850725728163,
+  "w_ratio": 10.283864568897584,
+  "rho_near_over_mean": 2.4180423733516316,
+  "rho_max_over_min": 8.216398976562475,
+  "pts_multi": 62
+ },
+ {
+  "label": "cylinder_re40 | non-overlap near-body | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   18,
+   81,
+   68,
+   33
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.18638245575154377,
+  "colloc_unused": [
+   0.323,
+   0.145,
+   0.147,
+   0.0
+  ],
+  "wall_bc_pts": [
+   250,
+   126,
+   125,
+   500
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.4691358024691357,
+  "w_max": 11.11111111111111,
+  "w_ratio": 4.500000000000001,
+  "rho_near_over_mean": 2.21000095063066,
+  "rho_max_over_min": 3.7523041763168488,
+  "pts_multi": 0
+ },
+ {
+  "label": "cylinder_re40 | non-overlap near-body | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   20,
+   80,
+   62,
+   38
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.18638245575154377,
+  "colloc_unused": [
+   0.323,
+   0.145,
+   0.147,
+   0.0
+  ],
+  "wall_bc_pts": [
+   250,
+   126,
+   125,
+   500
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.5,
+  "w_max": 10.0,
+  "w_ratio": 4.0,
+  "rho_near_over_mean": 2.21000095063066,
+  "rho_max_over_min": 3.7523041763168488,
+  "pts_multi": 0
+ },
+ {
+  "label": "cylinder_re40 | non-overlap quadrant | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   14,
+   87,
+   16,
+   83
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   125,
+   126,
+   125,
+   125
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.2988505747126435,
+  "w_max": 14.285714285714283,
+  "w_ratio": 6.2142857142857135,
+  "rho_near_over_mean": 1.4116114152565056,
+  "rho_max_over_min": 3.3898196304083212,
+  "pts_multi": 0
+ },
+ {
+  "label": "cylinder_re40 | non-overlap quadrant | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   15,
+   95,
+   17,
+   73
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   125,
+   126,
+   125,
+   125
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.1052631578947367,
+  "w_max": 13.333333333333332,
+  "w_ratio": 6.333333333333333,
+  "rho_near_over_mean": 1.4116114152565056,
+  "rho_max_over_min": 3.3898196304083212,
+  "pts_multi": 0
+ },
+ {
+  "label": "cylinder_re40 | offset quadrant | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   20,
+   43,
+   51,
+   86
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   0,
+   0,
+   500,
+   0
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.325581395348837,
+  "w_max": 10.0,
+  "w_ratio": 4.3,
+  "rho_near_over_mean": 0.8024266233398809,
+  "rho_max_over_min": 2.538041237113402,
+  "pts_multi": 0
+ },
+ {
+  "label": "cylinder_re40 | offset quadrant | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   22,
+   39,
+   56,
+   83
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   0,
+   0,
+   500,
+   0
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.4096385542168672,
+  "w_max": 9.090909090909092,
+  "w_ratio": 3.772727272727273,
+  "rho_near_over_mean": 0.8024266233398809,
+  "rho_max_over_min": 2.538041237113402,
+  "pts_multi": 0
+ },
+ {
+  "label": "cylinder_re40 | single network | draw -1",
+  "n_sub": 1,
+  "N": 200,
+  "N_k": [
+   200
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0
+  ],
+  "wall_bc_pts": [
+   500
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 1.0,
+  "w_max": 1.0,
+  "w_ratio": 1.0,
+  "rho_near_over_mean": 1.0,
+  "rho_max_over_min": 1.0,
+  "pts_multi": 0
+ },
+ {
+  "label": "cylinder_re40 | single network | draw 0",
+  "n_sub": 1,
+  "N": 200,
+  "N_k": [
+   200
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0
+  ],
+  "wall_bc_pts": [
+   500
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 1.0,
+  "w_max": 1.0,
+  "w_ratio": 1.0,
+  "rho_near_over_mean": 1.0,
+  "rho_max_over_min": 1.0,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re1k | overlap near-body | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   82,
+   101,
+   98,
+   70
+  ],
+  "frac_multi": 0.4630543488412598,
+  "frac_multi_train": 0.4630543488412598,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   564,
+   564,
+   564,
+   800
+  ],
+  "frac_3plus": 0.14145692555841913,
+  "w_min": 1.9801980198019802,
+  "w_max": 9.317181593719349,
+  "w_ratio": 4.705176704828272,
+  "rho_near_over_mean": 1.6469405791086138,
+  "rho_max_over_min": 4.826327769925615,
+  "pts_multi": 103
+ },
+ {
+  "label": "naca0012_re1k | overlap near-body | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   70,
+   119,
+   101,
+   73
+  ],
+  "frac_multi": 0.4630543488412598,
+  "frac_multi_train": 0.4630543488412598,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   564,
+   564,
+   564,
+   800
+  ],
+  "frac_3plus": 0.14145692555841913,
+  "w_min": 1.6806722689075628,
+  "w_max": 9.257739173249659,
+  "w_ratio": 5.508354808083548,
+  "rho_near_over_mean": 1.6469405791086138,
+  "rho_max_over_min": 4.826327769925615,
+  "pts_multi": 112
+ },
+ {
+  "label": "naca0012_re1k | overlap near-body f=0 | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   53,
+   108,
+   105,
+   68
+  ],
+  "frac_multi": 0.4630543488412598,
+  "frac_multi_train": 0.4630543488412598,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   564,
+   564,
+   564,
+   800
+  ],
+  "frac_3plus": 0.14145692555841913,
+  "w_min": 1.8518518518518516,
+  "w_max": 10.47137513286237,
+  "w_ratio": 5.65454257174568,
+  "rho_near_over_mean": 1.6469405791086138,
+  "rho_max_over_min": 4.826327769925615,
+  "pts_multi": 97
+ },
+ {
+  "label": "naca0012_re1k | overlap near-body f=0 | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   57,
+   115,
+   99,
+   64
+  ],
+  "frac_multi": 0.4630543488412598,
+  "frac_multi_train": 0.4630543488412598,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   564,
+   564,
+   564,
+   800
+  ],
+  "frac_3plus": 0.14145692555841913,
+  "w_min": 1.7391304347826086,
+  "w_max": 10.39310438480919,
+  "w_ratio": 5.976035021265285,
+  "rho_near_over_mean": 1.6469405791086138,
+  "rho_max_over_min": 4.826327769925615,
+  "pts_multi": 99
+ },
+ {
+  "label": "naca0012_re1k | overlap quadrant | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   56,
+   100,
+   52,
+   100
+  ],
+  "frac_multi": 0.32962189805711284,
+  "frac_multi_train": 0.32962189805711284,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   564,
+   564,
+   564,
+   564
+  ],
+  "frac_3plus": 0.02767800122676777,
+  "w_min": 2.0,
+  "w_max": 11.417582417582418,
+  "w_ratio": 5.708791208791209,
+  "rho_near_over_mean": 1.58166316372008,
+  "rho_max_over_min": 6.414978836541247,
+  "pts_multi": 78
+ },
+ {
+  "label": "naca0012_re1k | overlap quadrant | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   45,
+   120,
+   45,
+   102
+  ],
+  "frac_multi": 0.32962189805711284,
+  "frac_multi_train": 0.32962189805711284,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   564,
+   564,
+   564,
+   564
+  ],
+  "frac_3plus": 0.02767800122676777,
+  "w_min": 1.6666666666666665,
+  "w_max": 12.516339869281046,
+  "w_ratio": 7.509803921568627,
+  "rho_near_over_mean": 1.58166316372008,
+  "rho_max_over_min": 6.414978836541247,
+  "pts_multi": 88
+ },
+ {
+  "label": "naca0012_re1k | non-overlap near-body | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   21,
+   64,
+   47,
+   68
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.31327004288638766,
+  "colloc_unused": [
+   0.415,
+   0.274,
+   0.273,
+   0.0
+  ],
+  "wall_bc_pts": [
+   400,
+   200,
+   200,
+   800
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.941176470588235,
+  "w_max": 9.523809523809522,
+  "w_ratio": 3.2380952380952377,
+  "rho_near_over_mean": 1.5042707030969085,
+  "rho_max_over_min": 2.415584732665584,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re1k | non-overlap near-body | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   28,
+   61,
+   47,
+   64
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.31327004288638766,
+  "colloc_unused": [
+   0.415,
+   0.274,
+   0.273,
+   0.0
+  ],
+  "wall_bc_pts": [
+   400,
+   200,
+   200,
+   800
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 3.125,
+  "w_max": 7.1428571428571415,
+  "w_ratio": 2.2857142857142856,
+  "rho_near_over_mean": 1.5042707030969085,
+  "rho_max_over_min": 2.415584732665584,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re1k | non-overlap quadrant | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   21,
+   79,
+   23,
+   77
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   200,
+   200,
+   200,
+   200
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.5316455696202533,
+  "w_max": 9.523809523809522,
+  "w_ratio": 3.7619047619047614,
+  "rho_near_over_mean": 1.227760007960291,
+  "rho_max_over_min": 2.5546912892737166,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re1k | non-overlap quadrant | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   18,
+   92,
+   25,
+   65
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   200,
+   200,
+   200,
+   200
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.1739130434782608,
+  "w_max": 11.11111111111111,
+  "w_ratio": 5.111111111111112,
+  "rho_near_over_mean": 1.227760007960291,
+  "rho_max_over_min": 2.5546912892737166,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re1k | offset quadrant | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   31,
+   37,
+   74,
+   58
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   0,
+   0,
+   800,
+   0
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.7027027027027026,
+  "w_max": 6.451612903225806,
+  "w_ratio": 2.387096774193548,
+  "rho_near_over_mean": 0.724374896963979,
+  "rho_max_over_min": 2.588288776598535,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re1k | offset quadrant | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   32,
+   36,
+   68,
+   64
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   0,
+   0,
+   800,
+   0
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.941176470588235,
+  "w_max": 6.25,
+  "w_ratio": 2.125,
+  "rho_near_over_mean": 0.724374896963979,
+  "rho_max_over_min": 2.588288776598535,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re1k | single network | draw -1",
+  "n_sub": 1,
+  "N": 200,
+  "N_k": [
+   200
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0
+  ],
+  "wall_bc_pts": [
+   800
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 1.0,
+  "w_max": 1.0,
+  "w_ratio": 1.0,
+  "rho_near_over_mean": 1.0,
+  "rho_max_over_min": 1.0,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re1k | single network | draw 0",
+  "n_sub": 1,
+  "N": 200,
+  "N_k": [
+   200
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0
+  ],
+  "wall_bc_pts": [
+   800
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 1.0,
+  "w_max": 1.0,
+  "w_ratio": 1.0,
+  "rho_near_over_mean": 1.0,
+  "rho_max_over_min": 1.0,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re10k | overlap near-body | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   82,
+   101,
+   98,
+   70
+  ],
+  "frac_multi": 0.4630543488412598,
+  "frac_multi_train": 0.4630543488412598,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   564,
+   564,
+   564,
+   800
+  ],
+  "frac_3plus": 0.14145692555841913,
+  "w_min": 1.9801980198019802,
+  "w_max": 9.317181593719349,
+  "w_ratio": 4.705176704828272,
+  "rho_near_over_mean": 1.6469405791086138,
+  "rho_max_over_min": 4.826327769925615,
+  "pts_multi": 103
+ },
+ {
+  "label": "naca0012_re10k | overlap near-body | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   70,
+   119,
+   101,
+   73
+  ],
+  "frac_multi": 0.4630543488412598,
+  "frac_multi_train": 0.4630543488412598,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   564,
+   564,
+   564,
+   800
+  ],
+  "frac_3plus": 0.14145692555841913,
+  "w_min": 1.6806722689075628,
+  "w_max": 9.257739173249659,
+  "w_ratio": 5.508354808083548,
+  "rho_near_over_mean": 1.6469405791086138,
+  "rho_max_over_min": 4.826327769925615,
+  "pts_multi": 112
+ },
+ {
+  "label": "naca0012_re10k | overlap near-body f=0 | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   53,
+   108,
+   105,
+   68
+  ],
+  "frac_multi": 0.4630543488412598,
+  "frac_multi_train": 0.4630543488412598,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   564,
+   564,
+   564,
+   800
+  ],
+  "frac_3plus": 0.14145692555841913,
+  "w_min": 1.8518518518518516,
+  "w_max": 10.47137513286237,
+  "w_ratio": 5.65454257174568,
+  "rho_near_over_mean": 1.6469405791086138,
+  "rho_max_over_min": 4.826327769925615,
+  "pts_multi": 97
+ },
+ {
+  "label": "naca0012_re10k | overlap near-body f=0 | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   57,
+   115,
+   99,
+   64
+  ],
+  "frac_multi": 0.4630543488412598,
+  "frac_multi_train": 0.4630543488412598,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   564,
+   564,
+   564,
+   800
+  ],
+  "frac_3plus": 0.14145692555841913,
+  "w_min": 1.7391304347826086,
+  "w_max": 10.39310438480919,
+  "w_ratio": 5.976035021265285,
+  "rho_near_over_mean": 1.6469405791086138,
+  "rho_max_over_min": 4.826327769925615,
+  "pts_multi": 99
+ },
+ {
+  "label": "naca0012_re10k | overlap quadrant | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   56,
+   100,
+   52,
+   100
+  ],
+  "frac_multi": 0.32962189805711284,
+  "frac_multi_train": 0.32962189805711284,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   564,
+   564,
+   564,
+   564
+  ],
+  "frac_3plus": 0.02767800122676777,
+  "w_min": 2.0,
+  "w_max": 11.417582417582418,
+  "w_ratio": 5.708791208791209,
+  "rho_near_over_mean": 1.58166316372008,
+  "rho_max_over_min": 6.414978836541247,
+  "pts_multi": 78
+ },
+ {
+  "label": "naca0012_re10k | overlap quadrant | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   45,
+   120,
+   45,
+   102
+  ],
+  "frac_multi": 0.32962189805711284,
+  "frac_multi_train": 0.32962189805711284,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   564,
+   564,
+   564,
+   564
+  ],
+  "frac_3plus": 0.02767800122676777,
+  "w_min": 1.6666666666666665,
+  "w_max": 12.516339869281046,
+  "w_ratio": 7.509803921568627,
+  "rho_near_over_mean": 1.58166316372008,
+  "rho_max_over_min": 6.414978836541247,
+  "pts_multi": 88
+ },
+ {
+  "label": "naca0012_re10k | non-overlap near-body | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   21,
+   64,
+   47,
+   68
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.31327004288638766,
+  "colloc_unused": [
+   0.415,
+   0.274,
+   0.273,
+   0.0
+  ],
+  "wall_bc_pts": [
+   400,
+   200,
+   200,
+   800
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.941176470588235,
+  "w_max": 9.523809523809522,
+  "w_ratio": 3.2380952380952377,
+  "rho_near_over_mean": 1.5042707030969085,
+  "rho_max_over_min": 2.415584732665584,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re10k | non-overlap near-body | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   28,
+   61,
+   47,
+   64
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.31327004288638766,
+  "colloc_unused": [
+   0.415,
+   0.274,
+   0.273,
+   0.0
+  ],
+  "wall_bc_pts": [
+   400,
+   200,
+   200,
+   800
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 3.125,
+  "w_max": 7.1428571428571415,
+  "w_ratio": 2.2857142857142856,
+  "rho_near_over_mean": 1.5042707030969085,
+  "rho_max_over_min": 2.415584732665584,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re10k | non-overlap quadrant | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   21,
+   79,
+   23,
+   77
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   200,
+   200,
+   200,
+   200
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.5316455696202533,
+  "w_max": 9.523809523809522,
+  "w_ratio": 3.7619047619047614,
+  "rho_near_over_mean": 1.227760007960291,
+  "rho_max_over_min": 2.5546912892737166,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re10k | non-overlap quadrant | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   18,
+   92,
+   25,
+   65
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   200,
+   200,
+   200,
+   200
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.1739130434782608,
+  "w_max": 11.11111111111111,
+  "w_ratio": 5.111111111111112,
+  "rho_near_over_mean": 1.227760007960291,
+  "rho_max_over_min": 2.5546912892737166,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re10k | offset quadrant | draw -1",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   31,
+   37,
+   74,
+   58
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   0,
+   0,
+   800,
+   0
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.7027027027027026,
+  "w_max": 6.451612903225806,
+  "w_ratio": 2.387096774193548,
+  "rho_near_over_mean": 0.724374896963979,
+  "rho_max_over_min": 2.588288776598535,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re10k | offset quadrant | draw 0",
+  "n_sub": 4,
+  "N": 200,
+  "N_k": [
+   32,
+   36,
+   68,
+   64
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wall_bc_pts": [
+   0,
+   0,
+   800,
+   0
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 2.941176470588235,
+  "w_max": 6.25,
+  "w_ratio": 2.125,
+  "rho_near_over_mean": 0.724374896963979,
+  "rho_max_over_min": 2.588288776598535,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re10k | single network | draw -1",
+  "n_sub": 1,
+  "N": 200,
+  "N_k": [
+   200
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0
+  ],
+  "wall_bc_pts": [
+   800
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 1.0,
+  "w_max": 1.0,
+  "w_ratio": 1.0,
+  "rho_near_over_mean": 1.0,
+  "rho_max_over_min": 1.0,
+  "pts_multi": 0
+ },
+ {
+  "label": "naca0012_re10k | single network | draw 0",
+  "n_sub": 1,
+  "N": 200,
+  "N_k": [
+   200
+  ],
+  "frac_multi": 0.0,
+  "frac_multi_train": 0.0,
+  "colloc_unused": [
+   0.0
+  ],
+  "wall_bc_pts": [
+   800
+  ],
+  "frac_3plus": 0.0,
+  "w_min": 1.0,
+  "w_max": 1.0,
+  "w_ratio": 1.0,
+  "rho_near_over_mean": 1.0,
+  "rho_max_over_min": 1.0,
+  "pts_multi": 0
+ }
+]

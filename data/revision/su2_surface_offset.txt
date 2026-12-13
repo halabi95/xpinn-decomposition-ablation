@@ -1,0 +1,5 @@
+flow.vtu: refcheck_out/su2_s0125/flow.vtu (1128912 points), surface points: results_re10k_v2/base__re10k__nn__s42/surface.csv (600), reference: cases/naca0012_re10k/naca0012_re10k_aoa5_reference.npz
+far-field pressure 3.50e-05 (pressures below are raw SU2 values, the gauge of the reference)
+suction peak at the offset points, upper side: SU2 -0.395 at x/c 0.035, grid -0.390 at x/c 0.033
+RMS difference SU2 - grid: whole surface 0.0141, leading-edge region x/c < 0.1 0.0308, elsewhere 0.0012; largest |difference| 0.0759
+SU2 wall pressure: upper-side minimum -0.415 at x/c 0.027, maximum 0.511

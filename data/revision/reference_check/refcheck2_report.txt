@@ -1,0 +1,11 @@
+residual check (new): nu 0.0001, max_nut_over_nu 15.32, conv 0.2057, visc 0.1542, mom_resid 0.07503, cont_resid 0.05425, omitted 0.01463, omitted_over_visc 0.09492, mom_resid_nearbody 0.4036, mom_resid_far 0.02661
+residual check (submitted): nu 0.0001, max_nut_over_nu 1.01, conv 0.2449, visc 0.01979, mom_resid 0.1713, cont_resid 0.1059, omitted 0.002445, omitted_over_visc 0.1236, mom_resid_nearbody 0.8048, mom_resid_far 0.1
+momentum residual / omitted term = 5.1 -> "about five times"
+nu_t/nu on the evaluation grid: max 15.32 at x/c 1.285, y/c 0.085; share of points above 1: 5.5%, above 5: 3.5%
+  near-body box: max 15.32, median 0.318
+  upper surface ahead of separation, within 0.05c: max 0.10, median 0.023
+  wake x/c > 1.2: max 15.32, median 0.884
+  upstream x/c < -0.1: max 0.90, median 0.878
+submitted reference: max nu_t/nu 1.01
+s025: 6000 iterations, CL 0.209731, CD 0.051722, last-20% range CL 8.76e-06, CD 1.07e-06, rms[P] -5.27
+s0125: 6000 iterations, CL 0.205168, CD 0.052047, last-20% range CL 8.49e-06, CD 1.44e-06, rms[P] -5.88

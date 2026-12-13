@@ -1,0 +1,38 @@
+CYLINDER Re = 40 (FEniCS, P2/P1). L1 = original gmsh recipe regenerated; L2, L3 = sizes /2, /4. L0 (sizes x2) did not converge from the zero initial guess with the original Newton settings.
+  L1: cells 7596, dofs 34692, h_min 0.0477, Newton its 6, residual 4.76e+00 -> 1.76e-13, Cd 1.56143, L/D 2.2624, wall Cp min -0.9259 max 1.2245
+  L2: cells 29008, dofs 131556, h_min 0.0217, Newton its 6, residual 3.50e+00 -> 1.24e-13, Cd 1.56445, L/D 2.2652, wall Cp min -0.9258 max 1.2245
+  L3: cells 113452, dofs 512564, h_min 0.0107, Newton its 6, residual 2.75e+00 -> 6.22e-14, Cd 1.56537, L/D 2.2660, wall Cp min -0.9258 max 1.2245
+  stored reference: Cd 1.56143, wall Cp min -0.9259 max 1.2245
+  Cd change L1->L2 +0.193%, L2->L3 +0.059%, observed order 1.71, Richardson Cd 1.56578 (L1 -0.278%)
+            stored vs L1                u   0.000%  v   0.000%  p   0.000%   (59534 points) reproduction
+                L1 vs L3                u   0.038%  v   0.135%  p   0.246%   (59534 points) 
+                L2 vs L3                u   0.006%  v   0.024%  p   0.067%   (59534 points) 
+            stored vs L3                u   0.038%  v   0.135%  p   0.246%   (59534 points) reference vs finest
+
+NACA 0012 Re = 1,000 (FEniCS, P2/P1). L1 = original mesh (2 refinement passes); L0, L2 = 1 and 3 passes.
+  L0: cells 30393, dofs 139126, h_min 1.07e-04, Re reached 1000, final residual 4.42e-09, Cd 0.12809, Cl 0.25048, gauge-aligned Cp_upper min (0.005c above the wall) -0.6916
+  L1: cells 47891, dofs 219372, h_min 5.33e-05, Re reached 1000, final residual 2.95e-09, Cd 0.12754, Cl 0.24874, gauge-aligned Cp_upper min (0.005c above the wall) -0.6889
+  L2: cells 116957, dofs 533179, h_min 2.67e-05, Re reached 1000, final residual 1.66e-09, Cd 0.12752, Cl 0.24841, gauge-aligned Cp_upper min (0.005c above the wall) -0.6885
+  stored reference: Cd 0.12754, Cl 0.24874, gauge-aligned Cp_upper min -0.6889  (pressure level is arbitrary in this setup: no pressure condition, so only gauge-aligned values compare)
+  Cd change L0->L1 -0.426%, L1->L2 -0.022%
+  Cl change L0->L1 -0.698%, L1->L2 -0.130%
+            stored vs L1                u   0.000%  v   0.000%  p   0.000%   (104176 points) reproduction
+                L0 vs L2                u   0.521%  v   1.777%  p   3.228%   (104176 points) 
+                L1 vs L2                u   0.074%  v   0.269%  p   0.554%   (104176 points) 
+            stored vs L2                u   0.074%  v   0.269%  p   0.554%   (104176 points) reference vs finest
+
+NACA 0012 Re = 10,000 (SU2 8.3, INC_RANS SST).
+    regridded orig vs stored            u   0.000%  v   0.000%  p   0.000%   (104102 points) method check (original flow.vtu)
+  coarse      : points 2961, iterations 192, final rms[P] -8.00, rms[U] -8.17, CL 0.4713, CD 0.05085, wall Cp: suction peak -1.628 at x/c 0.027, max 1.314  (p_far 6.91e-05)
+  original    : points 15877, iterations 15000, final rms[P] -4.50, rms[U] -4.03, CL 0.4048, CD 0.04663, wall Cp: suction peak -1.582 at x/c 0.022, max 1.132  (p_far 3.19e-05)
+  regenerated : points 15371, iterations 15000, final rms[P] -4.21, rms[U] -3.78, CL 0.4055, CD 0.04668, wall Cp: suction peak -1.583 at x/c 0.022, max 1.131  (p_far 3.29e-05)
+  fine        : points 65548, iterations 15000, final rms[P] -4.53, rms[U] -4.26, CL 0.2558, CD 0.05058, wall Cp: suction peak -1.041 at x/c 0.014, max 1.110  (p_far 2.05e-05)
+  stored run (orig/surface_flow.vtu): wall Cp suction peak -1.578, max 1.142; stored npz Cd 0.04699, Cl 0.40368
+    original rerun vs stored            u   0.034%  v   0.104%  p   0.365%   (104102 points) reproduction
+       regenerated vs original rerun    u   0.058%  v   0.294%  p   0.844%   (104102 points) gmsh version, same sizes
+            coarse vs fine              u   3.747%  v  15.735%  p  51.955%   (104102 points) 
+    original rerun vs fine              u   2.794%  v  10.450%  p  35.833%   (104102 points) 
+       regenerated vs fine              u   2.815%  v  10.531%  p  36.132%   (104102 points) 
+            stored vs fine              u   2.771%  v  10.374%  p  35.565%   (104102 points) reference vs finest
+  continuation: 10 segments of 200 iterations after iteration 15000
+   after +2000 its vs original rerun    u   0.002%  v   0.039%  p   0.251%   (104102 points) iteration change

@@ -1,0 +1,75 @@
+uvnoise2__cyl__on__s42 | cylinder_re40 | sphinx_cylinder_rev.py | 12 | --interface-frac 0.1 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__cyl__on__s123 | cylinder_re40 | sphinx_cylinder_rev.py | 12 | --interface-frac 0.1 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__cyl__on__s456 | cylinder_re40 | sphinx_cylinder_rev.py | 12 | --interface-frac 0.1 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__cyl__oq__s42 | cylinder_re40 | sphinx_cylinder_A_rev.py | 12 | --interface-frac 0.1 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__cyl__oq__s123 | cylinder_re40 | sphinx_cylinder_A_rev.py | 12 | --interface-frac 0.1 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__cyl__oq__s456 | cylinder_re40 | sphinx_cylinder_A_rev.py | 12 | --interface-frac 0.1 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__cyl__nn__s42 | cylinder_re40 | sphinx_cylinder_D_rev.py | 12 | --interface-frac 0.0 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__cyl__nn__s123 | cylinder_re40 | sphinx_cylinder_D_rev.py | 12 | --interface-frac 0.0 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__cyl__nn__s456 | cylinder_re40 | sphinx_cylinder_D_rev.py | 12 | --interface-frac 0.0 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__cyl__nq__s42 | cylinder_re40 | sphinx_cylinder_nonoverlap_rev.py | 12 | --interface-frac 0.0 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__cyl__nq__s123 | cylinder_re40 | sphinx_cylinder_nonoverlap_rev.py | 12 | --interface-frac 0.0 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__cyl__nq__s456 | cylinder_re40 | sphinx_cylinder_nonoverlap_rev.py | 12 | --interface-frac 0.0 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__cyl__single__s42 | cylinder_re40 | sphinx_cylinder_single_rev.py | 24 | --interface-frac 0.0 --seed 42 --draw 0 --width 256 --data-vars uv --noise 0.02 --save-model
+uvnoise2__cyl__single__s123 | cylinder_re40 | sphinx_cylinder_single_rev.py | 24 | --interface-frac 0.0 --seed 123 --draw 1 --width 256 --data-vars uv --noise 0.02 --save-model
+uvnoise2__cyl__single__s456 | cylinder_re40 | sphinx_cylinder_single_rev.py | 24 | --interface-frac 0.0 --seed 456 --draw 2 --width 256 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re1k__on__s42 | naca0012_re1k | sphinx_naca_re1k_rev.py | 12 | --interface-frac 0.1 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re1k__on__s123 | naca0012_re1k | sphinx_naca_re1k_rev.py | 12 | --interface-frac 0.1 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re1k__on__s456 | naca0012_re1k | sphinx_naca_re1k_rev.py | 12 | --interface-frac 0.1 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re1k__oq__s42 | naca0012_re1k | sphinx_naca_re1k_A_rev.py | 12 | --interface-frac 0.1 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re1k__oq__s123 | naca0012_re1k | sphinx_naca_re1k_A_rev.py | 12 | --interface-frac 0.1 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re1k__oq__s456 | naca0012_re1k | sphinx_naca_re1k_A_rev.py | 12 | --interface-frac 0.1 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re1k__nn__s42 | naca0012_re1k | sphinx_naca_re1k_D_rev.py | 12 | --interface-frac 0.0 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re1k__nn__s123 | naca0012_re1k | sphinx_naca_re1k_D_rev.py | 12 | --interface-frac 0.0 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re1k__nn__s456 | naca0012_re1k | sphinx_naca_re1k_D_rev.py | 12 | --interface-frac 0.0 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re1k__nq__s42 | naca0012_re1k | sphinx_naca_re1k_nonoverlap_rev.py | 12 | --interface-frac 0.0 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re1k__nq__s123 | naca0012_re1k | sphinx_naca_re1k_nonoverlap_rev.py | 12 | --interface-frac 0.0 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re1k__nq__s456 | naca0012_re1k | sphinx_naca_re1k_nonoverlap_rev.py | 12 | --interface-frac 0.0 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re1k__single__s42 | naca0012_re1k | sphinx_naca_re1k_single_rev.py | 24 | --interface-frac 0.0 --seed 42 --draw 0 --width 256 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re1k__single__s123 | naca0012_re1k | sphinx_naca_re1k_single_rev.py | 24 | --interface-frac 0.0 --seed 123 --draw 1 --width 256 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re1k__single__s456 | naca0012_re1k | sphinx_naca_re1k_single_rev.py | 24 | --interface-frac 0.0 --seed 456 --draw 2 --width 256 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__on__s42 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__on__s123 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__on__s456 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__oq__s42 | naca0012_re10k | sphinx_naca_re10k_A_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__oq__s123 | naca0012_re10k | sphinx_naca_re10k_A_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__oq__s456 | naca0012_re10k | sphinx_naca_re10k_A_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__nn__s42 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__nn__s123 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__nn__s456 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__nq__s42 | naca0012_re10k | sphinx_naca_re10k_nonoverlap_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__nq__s123 | naca0012_re10k | sphinx_naca_re10k_nonoverlap_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__nq__s456 | naca0012_re10k | sphinx_naca_re10k_nonoverlap_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__single__s42 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --width 256 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__single__s123 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --width 256 --data-vars uv --noise 0.02 --save-model
+uvnoise2__re10k__single__s456 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --width 256 --data-vars uv --noise 0.02 --save-model
+offqov__cyl__offqov__s42 | cylinder_re40 | sphinx_cylinder_A_offset_rev.py | 12 | --interface-frac 0.1 --seed 42 --draw 0 --save-model
+offqov__cyl__offqov__s123 | cylinder_re40 | sphinx_cylinder_A_offset_rev.py | 12 | --interface-frac 0.1 --seed 123 --draw 1 --save-model
+offqov__cyl__offqov__s456 | cylinder_re40 | sphinx_cylinder_A_offset_rev.py | 12 | --interface-frac 0.1 --seed 456 --draw 2 --save-model
+offqov__re1k__offqov__s42 | naca0012_re1k | sphinx_naca_re1k_A_offset_rev.py | 12 | --interface-frac 0.1 --seed 42 --draw 0 --save-model
+offqov__re1k__offqov__s123 | naca0012_re1k | sphinx_naca_re1k_A_offset_rev.py | 12 | --interface-frac 0.1 --seed 123 --draw 1 --save-model
+offqov__re1k__offqov__s456 | naca0012_re1k | sphinx_naca_re1k_A_offset_rev.py | 12 | --interface-frac 0.1 --seed 456 --draw 2 --save-model
+offqov__re10k__offqov__s42 | naca0012_re10k | sphinx_naca_re10k_A_offset_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 42 --draw 0 --save-model
+offqov__re10k__offqov__s123 | naca0012_re10k | sphinx_naca_re10k_A_offset_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 123 --draw 1 --save-model
+offqov__re10k__offqov__s456 | naca0012_re10k | sphinx_naca_re10k_A_offset_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 456 --draw 2 --save-model
+lam1__re1k__on__s42 | naca0012_re1k | sphinx_naca_re1k_rev.py | 12 | --interface-frac 0.1 --seed 42 --draw 0 --lambda-intf 1 --save-model
+lam1__re1k__on__s123 | naca0012_re1k | sphinx_naca_re1k_rev.py | 12 | --interface-frac 0.1 --seed 123 --draw 1 --lambda-intf 1 --save-model
+lam1__re1k__on__s456 | naca0012_re1k | sphinx_naca_re1k_rev.py | 12 | --interface-frac 0.1 --seed 456 --draw 2 --lambda-intf 1 --save-model
+lam1__re1k__oq__s42 | naca0012_re1k | sphinx_naca_re1k_A_rev.py | 12 | --interface-frac 0.1 --seed 42 --draw 0 --lambda-intf 1 --save-model
+lam1__re1k__oq__s123 | naca0012_re1k | sphinx_naca_re1k_A_rev.py | 12 | --interface-frac 0.1 --seed 123 --draw 1 --lambda-intf 1 --save-model
+lam1__re1k__oq__s456 | naca0012_re1k | sphinx_naca_re1k_A_rev.py | 12 | --interface-frac 0.1 --seed 456 --draw 2 --lambda-intf 1 --save-model
+lam100__re1k__on__s42 | naca0012_re1k | sphinx_naca_re1k_rev.py | 12 | --interface-frac 0.1 --seed 42 --draw 0 --lambda-intf 100 --save-model
+lam100__re1k__on__s123 | naca0012_re1k | sphinx_naca_re1k_rev.py | 12 | --interface-frac 0.1 --seed 123 --draw 1 --lambda-intf 100 --save-model
+lam100__re1k__on__s456 | naca0012_re1k | sphinx_naca_re1k_rev.py | 12 | --interface-frac 0.1 --seed 456 --draw 2 --lambda-intf 100 --save-model
+lam100__re1k__oq__s42 | naca0012_re1k | sphinx_naca_re1k_A_rev.py | 12 | --interface-frac 0.1 --seed 42 --draw 0 --lambda-intf 100 --save-model
+lam100__re1k__oq__s123 | naca0012_re1k | sphinx_naca_re1k_A_rev.py | 12 | --interface-frac 0.1 --seed 123 --draw 1 --lambda-intf 100 --save-model
+lam100__re1k__oq__s456 | naca0012_re1k | sphinx_naca_re1k_A_rev.py | 12 | --interface-frac 0.1 --seed 456 --draw 2 --lambda-intf 100 --save-model
+single128__cyl__single128__s42 | cylinder_re40 | sphinx_cylinder_single_rev.py | 24 | --interface-frac 0.0 --seed 42 --draw 0 --width 128 --save-model
+single128__cyl__single128__s123 | cylinder_re40 | sphinx_cylinder_single_rev.py | 24 | --interface-frac 0.0 --seed 123 --draw 1 --width 128 --save-model
+single128__cyl__single128__s456 | cylinder_re40 | sphinx_cylinder_single_rev.py | 24 | --interface-frac 0.0 --seed 456 --draw 2 --width 128 --save-model
+single128__re1k__single128__s42 | naca0012_re1k | sphinx_naca_re1k_single_rev.py | 24 | --interface-frac 0.0 --seed 42 --draw 0 --width 128 --save-model
+single128__re1k__single128__s123 | naca0012_re1k | sphinx_naca_re1k_single_rev.py | 24 | --interface-frac 0.0 --seed 123 --draw 1 --width 128 --save-model
+single128__re1k__single128__s456 | naca0012_re1k | sphinx_naca_re1k_single_rev.py | 24 | --interface-frac 0.0 --seed 456 --draw 2 --width 128 --save-model
+single128__re10k__single128__s42 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --width 128 --save-model
+single128__re10k__single128__s123 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --width 128 --save-model
+single128__re10k__single128__s456 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --width 128 --save-model

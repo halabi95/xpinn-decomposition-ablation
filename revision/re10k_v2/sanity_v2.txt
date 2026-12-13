@@ -1,0 +1,2 @@
+base__re10k__on__s42 | naca0012_re10k | sphinx_naca_re10k_rev.py | 12 | --re 10000 --interface-frac 0.1 --seed 42 --draw 0 --save-model
+single__re10k__single__s42 | naca0012_re10k | sphinx_naca_re10k_single_rev.py | 24 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --width 256 --save-model

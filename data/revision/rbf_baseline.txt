@@ -1,0 +1,26 @@
+cyl   f=0                    draw  0  u   4.49  v  33.68  p  25.44  p(mean removed)  27.07
+cyl   f=0                    draw  1  u   5.39  v  33.19  p  29.24  p(mean removed)  30.95
+cyl   f=0                    draw  2  u   4.15  v  38.23  p  26.41  p(mean removed)  28.12
+cyl   f=0.1 near-body bands  draw  0  u   4.41  v  43.60  p  18.81  p(mean removed)  20.02
+cyl   f=0.1 near-body bands  draw  1  u   5.47  v  24.23  p  19.23  p(mean removed)  20.43
+cyl   f=0.1 near-body bands  draw  2  u   4.21  v  37.35  p  23.67  p(mean removed)  25.16
+re1k  f=0                    draw  0  u   7.53  v  18.68  p  11.78  p(mean removed)  42.96
+re1k  f=0                    draw  1  u   7.99  v  18.53  p  12.89  p(mean removed)  46.95
+re1k  f=0                    draw  2  u   8.64  v  19.62  p  13.54  p(mean removed)  49.55
+re1k  f=0.1 near-body bands  draw  0  u   7.29  v  27.41  p  12.77  p(mean removed)  46.68
+re1k  f=0.1 near-body bands  draw  1  u   7.22  v  17.34  p   9.47  p(mean removed)  34.68
+re1k  f=0.1 near-body bands  draw  2  u   8.26  v  19.65  p  13.86  p(mean removed)  50.73
+re10k f=0                    draw  0  u   9.15  v  19.21  p  41.53  p(mean removed)  42.83
+re10k f=0                    draw  1  u   6.75  v  18.27  p  44.71  p(mean removed)  46.08
+re10k f=0                    draw  2  u   8.09  v  20.49  p  48.11  p(mean removed)  49.74
+re10k f=0.1 near-body bands  draw  0  u   8.01  v  25.68  p  47.89  p(mean removed)  49.45
+re10k f=0.1 near-body bands  draw  1  u   6.96  v  16.41  p  35.68  p(mean removed)  36.92
+re10k f=0.1 near-body bands  draw  2  u   8.16  v  19.56  p  49.42  p(mean removed)  51.11
+
+summary: mean [min-max] over draws
+cyl   f=0                    draws 0-2    u   4.68 [ 4.15- 5.39]  v  35.03 [33.19-38.23]  p  27.03 [25.44-29.24]  p_gauge  28.71 [27.07-30.95]
+cyl   f=0.1 near-body bands  draws 0-2    u   4.70 [ 4.21- 5.47]  v  35.06 [24.23-43.60]  p  20.57 [18.81-23.67]  p_gauge  21.87 [20.02-25.16]
+re1k  f=0                    draws 0-2    u   8.05 [ 7.53- 8.64]  v  18.94 [18.53-19.62]  p  12.74 [11.78-13.54]  p_gauge  46.49 [42.96-49.55]
+re1k  f=0.1 near-body bands  draws 0-2    u   7.59 [ 7.22- 8.26]  v  21.46 [17.34-27.41]  p  12.03 [ 9.47-13.86]  p_gauge  44.03 [34.68-50.73]
+re10k f=0                    draws 0-2    u   8.00 [ 6.75- 9.15]  v  19.32 [18.27-20.49]  p  44.78 [41.53-48.11]  p_gauge  46.22 [42.83-49.74]
+re10k f=0.1 near-body bands  draws 0-2    u   7.71 [ 6.96- 8.16]  v  20.55 [16.41-25.68]  p  44.33 [35.68-49.42]  p_gauge  45.83 [36.92-51.11]

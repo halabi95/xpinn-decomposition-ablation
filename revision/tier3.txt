@@ -1,0 +1,18 @@
+nnstrict__cyl__nnstrict__s42 | cylinder_re40 | sphinx_cylinder_D_rev.py | 12 | --interface-frac 0.0 --seed 42 --draw 0 --strict-partition --save-model
+nnstrict__cyl__nnstrict__s123 | cylinder_re40 | sphinx_cylinder_D_rev.py | 12 | --interface-frac 0.0 --seed 123 --draw 1 --strict-partition --save-model
+nnstrict__cyl__nnstrict__s456 | cylinder_re40 | sphinx_cylinder_D_rev.py | 12 | --interface-frac 0.0 --seed 456 --draw 2 --strict-partition --save-model
+nnstrict__re1k__nnstrict__s42 | naca0012_re1k | sphinx_naca_re1k_D_rev.py | 12 | --interface-frac 0.0 --seed 42 --draw 0 --strict-partition --save-model
+nnstrict__re1k__nnstrict__s123 | naca0012_re1k | sphinx_naca_re1k_D_rev.py | 12 | --interface-frac 0.0 --seed 123 --draw 1 --strict-partition --save-model
+nnstrict__re1k__nnstrict__s456 | naca0012_re1k | sphinx_naca_re1k_D_rev.py | 12 | --interface-frac 0.0 --seed 456 --draw 2 --strict-partition --save-model
+nnstrict__re10k__nnstrict__s42 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --strict-partition --save-model
+nnstrict__re10k__nnstrict__s123 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --strict-partition --save-model
+nnstrict__re10k__nnstrict__s456 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --strict-partition --save-model
+uvstrict__cyl__nnstrict__s42 | cylinder_re40 | sphinx_cylinder_D_rev.py | 12 | --interface-frac 0.0 --seed 42 --draw 0 --strict-partition --data-vars uv --save-model
+uvstrict__cyl__nnstrict__s123 | cylinder_re40 | sphinx_cylinder_D_rev.py | 12 | --interface-frac 0.0 --seed 123 --draw 1 --strict-partition --data-vars uv --save-model
+uvstrict__cyl__nnstrict__s456 | cylinder_re40 | sphinx_cylinder_D_rev.py | 12 | --interface-frac 0.0 --seed 456 --draw 2 --strict-partition --data-vars uv --save-model
+uvstrict__re1k__nnstrict__s42 | naca0012_re1k | sphinx_naca_re1k_D_rev.py | 12 | --interface-frac 0.0 --seed 42 --draw 0 --strict-partition --data-vars uv --save-model
+uvstrict__re1k__nnstrict__s123 | naca0012_re1k | sphinx_naca_re1k_D_rev.py | 12 | --interface-frac 0.0 --seed 123 --draw 1 --strict-partition --data-vars uv --save-model
+uvstrict__re1k__nnstrict__s456 | naca0012_re1k | sphinx_naca_re1k_D_rev.py | 12 | --interface-frac 0.0 --seed 456 --draw 2 --strict-partition --data-vars uv --save-model
+uvstrict__re10k__nnstrict__s42 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 42 --draw 0 --strict-partition --data-vars uv --save-model
+uvstrict__re10k__nnstrict__s123 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 123 --draw 1 --strict-partition --data-vars uv --save-model
+uvstrict__re10k__nnstrict__s456 | naca0012_re10k | sphinx_naca_re10k_D_rev.py | 12 | --re 10000 --interface-frac 0.0 --seed 456 --draw 2 --strict-partition --data-vars uv --save-model

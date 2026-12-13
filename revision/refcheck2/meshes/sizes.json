@@ -1,0 +1,20 @@
+{
+ "s025": {
+  "NELEM": 534965,
+  "NPOIN": 279901,
+  "MARKER_airfoil": 1635,
+  "MARKER_farfield": 380,
+  "scale": 0.25,
+  "gz_bytes": 11696681,
+  "seconds": 23
+ },
+ "s0125": {
+  "NELEM": 2162461,
+  "NPOIN": 1128912,
+  "MARKER_airfoil": 3269,
+  "MARKER_farfield": 756,
+  "scale": 0.125,
+  "gz_bytes": 48748974,
+  "seconds": 118
+ }
+}
